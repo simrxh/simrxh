@@ -13,9 +13,9 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/simrah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/simrah" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/unfillltered/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/unfillltered/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/simrxh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/simrxh/" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/simrah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="simrah" height="30" width="40" /></a>
+<a href="https://instagram.com/unfillltered/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="unfillltered/" height="30" width="40" /></a>
+<a href="https://www.leetcode.com/simrxh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="simrxh" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
