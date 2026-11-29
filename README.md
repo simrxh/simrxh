@@ -1,9 +1,7 @@
-<h1 align="center">Hi 👋, I'm Simrah Ahmad</h1>
-<h3 align="center">A student with mixed interests from India</h3>
+<h1 align="center">Hi 👋, I'm sim !!! </h1>
+<h3 align="center"> jack of all trades , master of none </h3>
 
 - 🔭 I’m currently working on **figuring out a path**
-
-- 🌱 I’m currently learning **DSA , Machine Learning**
 
 - 📫 How to reach me **simrahcollege@gmail.com**
 
